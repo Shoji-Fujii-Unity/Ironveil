@@ -1,0 +1,10 @@
+perf start
+level=0 seconds=300 trace=off
+i=1500 t=50s units=20 wave=0 totalMs=440
+i=3000 t=100s units=19 wave=1 totalMs=915
+i=4500 t=150s units=31 wave=2 totalMs=1370
+i=6000 t=200s units=43 wave=4 totalMs=1864
+i=7500 t=250s units=48 wave=5 totalMs=2432
+i=9000 t=300s units=51 wave=6 totalMs=3082
+done over=false t=300.0 total=3083ms
+counters step:9000/3023 findPath:960/28 navigationGrid:960/2 moveTo:150958/1138 separation:9000/39 findEnemyNear:211215/169 combat:10699/82 hit:118/2 stampVision:9000/1402 decayFog:9000/28 aiThink:230/5 spawnUnit:57/0 gatherWork:115309/851 autoGather:12/0 tryTrainDone:79/1 invalidateNavigation:4/0 addBuilding:4/0 placeEnemy:4/0 placePlayer:0/0 spawnEndlessWave:6/1 launchWave:0/0 finishResearch:0/0 checkEnd:9000/3 finish:0/0 atkPoint:6/0 hostile:0/0 visibleAt:0/0 buildWork:1771/5 repairWork:0/0 setStance:0/0
